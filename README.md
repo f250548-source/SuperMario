@@ -5,8 +5,8 @@
 ## Members
 | Name | Roll number | Modules |
 |---|---|---|
-| Haziq Salman | 25F-XXXX | 1–8: program skeleton and build, video mode and colours, level map and tiles, sprites, frame buffer, camera and scrolling, keyboard interrupt, timer and game clock; text, font and screens |
-| Aayan Abdullah | 25F-XXXX | 9–15: player physics, collision, enemies and shells, blocks/coins/mushrooms, score/health/lives/HUD, game states and screens flow, win/lose/restart |
+| Haziq Salman | 25F-0548 | 1–8: program skeleton and build, video mode and colours, level map and tiles, sprites, frame buffer, camera and scrolling, keyboard interrupt, timer and game clock; text, font and screens |
+| Aayan Abdullah | 25F-0732 | 9–15: player physics, collision, enemies and shells, blocks/coins/mushrooms, score/health/lives/HUD, game states and screens flow, win/lose/restart |
 
 ## Modules (files)
 | File | Contents |
